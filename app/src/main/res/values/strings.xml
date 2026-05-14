@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Namma Raste Health</string>
+    <string name="dashboard">Dashboard</string>
+    <string name="directory">Directory</string>
+    <string name="report">Report</string>
+    <string name="map">Map</string>
+    <string name="login">Login</string>
+    <string name="register">Register</string>
+    <string name="email">Email</string>
+    <string name="password">Password</string>
+</resources>

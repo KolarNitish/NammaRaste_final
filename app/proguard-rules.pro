@@ -1,0 +1,2 @@
+-keep class com.nammaraste.health.data.model.** { *; }
+-keepclassmembers class * extends androidx.room.RoomDatabase { *; }
