@@ -19,7 +19,7 @@ android {
         testInstrumentationRunner "androidx.test.runner.AndroidJUnitRunner"
 
         manifestPlaceholders = [
-                MAPS_API_KEY: "AIzaSyDefVU3Ash5074sdYCRA8EtpJlpvzl7x0o"
+                MAPS_API_KEY: "MAP API KEY"
         ]
     }
 
